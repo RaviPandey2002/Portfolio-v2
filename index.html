@@ -1,661 +1,657 @@
-<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="#0a0a0c" name="theme-color">
 <title>RAVI PANDEY | Full-Stack Developer</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2
-family=JetBrains+Mono:wght@400;500;700&amp;family=Geist:wght@400;600;700;900&am
-;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2
-family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-rel="stylesheet">
-<!-- Tailwind Config Execution -->
-<script id="tailwind-config">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script>
 tailwind.config = {
-darkMode: "class",
-theme: {
-extend: {
-"colors": {
-"on-surface-variant": "#c4c6d0",
-"surface-container-low": "#0e0e10",
-"surface-container": "#111113",
-"surface-container-lowest": "#050505",
-"on-primary-fixed-variant": "#2c4677",
-"on-primary-container": "#385283",
-"on-tertiary-fixed-variant": "#404176",
-"inverse-surface": "#e5e1e4",
-"on-secondary-fixed": "#002114",
-"outline-variant": "#2a2a2e",
-"outline": "#8e909a",
-"terminal-header": "#111113",
-"primary-fixed-dim": "#adc6ff",
-"secondary-container": "#00b47d",
-"surface-tint": "#adc6ff",
-"surface": "#131315",
-"on-error": "#690005",
-"on-primary": "#122f5f",
-"on-background": "#e5e1e4",
-"secondary-fixed": "#6ffbbe",
-"on-error-container": "#ffdad6",
-"tertiary": "#e1dfff",
-"error-container": "#93000a",
-"secondary-fixed-dim": "#4edea3","tertiary-fixed-dim": "#c0c1ff",
-"background": "#131315",
-"surface-dim": "#131315",
-"on-surface": "#e5e1e4",
-"on-secondary": "#003824",
-"secondary": "#4edea3",
-"surface-container-highest": "#353437",
-"on-tertiary-container": "#4b4d83",
-"surface-variant": "#353437",
-"primary-fixed": "#d8e2ff",
-"on-primary-fixed": "#001a42",
-"on-tertiary-fixed": "#131449",
-"tertiary-container": "#c0c1ff",
-"surface-container-high": "#2a2a2c",
-"surface-bright": "#39393b",
-"primary-container": "#adc6ff",
-"on-tertiary": "#292b5e",
-"primary": "#d8e2ff",
-"tertiary-fixed": "#e1e0ff",
-"on-secondary-fixed-variant": "#005236",
-"error": "#ffb4ab",
-"inverse-primary": "#455e90",
-"inverse-on-surface": "#313032",
-"on-secondary-container": "#003e28",
-"scanline-overlay": "rgba(173, 198, 255, 0.02)"
-},
-"borderRadius": {
-"DEFAULT": "0.25rem",
-"lg": "0.5rem",
-"xl": "0.75rem",
-"full": "9999px"
-},
-"spacing": {
-"container-max": "1100px",
-"section-gap-mobile": "48px",
-"gutter": "24px",
-"section-gap": "80px",
-"unit": "4px"
-},
-"fontFamily": {
-"code-md": ["JetBrains Mono"],
-"label-sm": ["JetBrains Mono"],"headline-lg": ["Geist"],
-"headline-xl-mobile": ["Geist"],
-"body-md": ["Geist"],
-"body-lg": ["Geist"],
-"headline-xl": ["Geist"]
-},
-"fontSize": {
-"code-md": ["16px", {"lineHeight": "1.5", "fontWeight": "500"}],
-"label-sm": ["11px", {"lineHeight": "1", "letterSpacing": "0.2em", "fontWeight":
-"500"}],
-"headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
-"headline-xl-mobile": ["60px", {"lineHeight": "1", "fontWeight": "700"}],
-"body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
-"body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}],
-"headline-xl": ["96px", {"lineHeight": "1", "letterSpacing": "-0.05em",
-"fontWeight": "700"}]
-}
-},
-},
-}
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "background": "#131315",
+        "surface": "#131315",
+        "surface-container": "#111113",
+        "surface-container-low": "#0e0e10",
+        "surface-container-lowest": "#050505",
+        "surface-container-high": "#2a2a2c",
+        "surface-container-highest": "#353437",
+        "surface-variant": "#353437",
+        "outline": "#8e909a",
+        "outline-variant": "#2a2a2e",
+        "primary": "#d8e2ff",
+        "primary-container": "#adc6ff",
+        "secondary": "#4edea3",
+        "secondary-container": "#00b47d",
+        "tertiary": "#e1dfff",
+        "on-background": "#e5e1e4",
+        "on-surface": "#e5e1e4",
+        "on-surface-variant": "#c4c6d0",
+        "on-primary": "#122f5f",
+        "on-secondary": "#003824"
+      },
+      spacing: {
+        "container-max": "1100px",
+        "section-gap": "80px"
+      },
+      fontFamily: {
+        "headline": ["Geist", "sans-serif"],
+        "body": ["Geist", "sans-serif"],
+        "code": ["JetBrains Mono", "monospace"]
+      },
+      boxShadow: {
+        "nav": "0 16px 40px rgba(0, 0, 0, 0.28)",
+        "card": "0 20px 40px rgba(0, 0, 0, 0.2)"
+      }
+    }
+  }
+};
 </script>
 <style>
-body {
-background-color: #0a0a0c;
-color: #e5e1e4;
-overflow-x: hidden;
-cursor: crosshair;
+html {
+  scroll-behavior: smooth;
 }
-  .scanlines {
-position: fixed;
-inset: 0;
-background: linear-gradient(
-to bottom,
-transparent 50%,
-rgba(173, 198, 255, 0.01) 50%
-);
-background-size: 100% 4px;
-pointer-events: none;
-z-index: 100;
-}
-.cyber-glow {
-filter: drop-shadow(0 0 8px rgba(78, 222, 163, 0.4));
-}
-  .glass-card {
-background: rgba(17, 17, 19, 0.7);
-backdrop-filter: blur(12px);
-border: 1px solid rgba(42, 42, 46, 1);
-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-  .glass-card:hover {
-border-color: rgba(173, 198, 255, 0.3);
-background: rgba(255, 255, 255, 0.02);
-}
-  .status-pulse {
-animation: pulse 2s infinite;
-}
-  @keyframes pulse {
-0% { transform: scale(0.95); opacity: 0.5; }
-50% { transform: scale(1); opacity: 1; }
-100% { transform: scale(0.95); opacity: 0.5; }
-}
-  .asymmetric-grid {
-display: grid;
-grid-template-columns: repeat(12, 1fr);
-gap: 24px;
-}
-  ::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #0a0a0c; }
-::-webkit-scrollbar-thumb { background: #2a2a2e; border-radius: 10px; }
-::-webkit-scrollbar-thumb:hover { background: #4edea3; }
 
-@media (max-width: 768px){
-.hero-bg-text{font-size:80px !important; left:-10px !important;}
-.hero-title{font-size:3rem !important; line-height:1 !important;}
-.project-wide{height:260px !important;}
-.scanlines{opacity:.3;}}
-@media (min-width:769px) and (max-width:1024px){
-.hero-title{font-size:5rem !important;}
+body {
+  background:
+    radial-gradient(circle at top left, rgba(78, 222, 163, 0.08), transparent 35%),
+    radial-gradient(circle at top right, rgba(173, 198, 255, 0.08), transparent 30%),
+    #0a0a0c;
+  color: #e5e1e4;
+  overflow-x: hidden;
+  font-family: "Geist", sans-serif;
 }
- </style>
+
+.scanlines {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 50%, rgba(173, 198, 255, 0.012) 50%);
+  background-size: 100% 4px;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.glass-card {
+  background: rgba(17, 17, 19, 0.72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(42, 42, 46, 1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.16);
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(173, 198, 255, 0.24);
+  background: rgba(20, 20, 22, 0.82);
+}
+
+.status-pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.95); opacity: 0.5; }
+  50% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.5; }
+}
+
+.project-panel {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.7s ease;
+}
+
+.project-panel--hirehub {
+  background:
+    linear-gradient(135deg, rgba(78, 222, 163, 0.24), transparent 55%),
+    linear-gradient(180deg, rgba(17, 17, 19, 0.15), rgba(17, 17, 19, 0.7)),
+    #10151b;
+}
+
+.project-panel--expense {
+  background:
+    linear-gradient(135deg, rgba(216, 226, 255, 0.22), transparent 58%),
+    linear-gradient(180deg, rgba(17, 17, 19, 0.12), rgba(17, 17, 19, 0.74)),
+    #15131a;
+}
+
+.project-panel--xerox {
+  background:
+    linear-gradient(120deg, rgba(78, 222, 163, 0.18), rgba(216, 226, 255, 0.12) 45%, transparent 70%),
+    linear-gradient(180deg, rgba(10, 10, 12, 0.24), rgba(10, 10, 12, 0.82)),
+    #0f1117;
+}
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-bg-text {
+  font-size: clamp(5rem, 18vw, 15rem);
+  line-height: 0.9;
+  margin-left: max(-0.04em, -8px);
+  white-space: nowrap;
+}
+
+.project-grid:hover .project-panel {
+  transform: scale(1.04);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2e;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4edea3;
+}
+
+@media (max-width: 768px) {
+  .hero-bg-text {
+    font-size: clamp(4.5rem, 22vw, 6rem) !important;
+    margin-left: -4px !important;
+  }
+
+  .hero-title {
+    font-size: 3rem !important;
+    line-height: 1 !important;
+  }
+
+  .project-wide {
+    height: 260px !important;
+  }
+
+  .scanlines {
+    opacity: 0.28;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-title {
+    font-size: 5rem !important;
+  }
+}
+</style>
 </head>
 <body class="selection:bg-secondary selection:text-on-secondary">
 <div class="scanlines"></div>
-<!-- TopNavBar -->
-<nav class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl border-b border
-outline-variant">
-<div class="max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8 w-full">
-<div class="h-16 flex items-center justify-between">
-<div class="font-headline-lg text-headline-lg font-bold text-primary tracking
-tighter">RAVI.DEV</div>
-<div class="hidden md:flex gap-8 items-center">
-<a class="font-code-md text-code-md uppercase tracking-widest text-primary border-b-2
-border-primary pb-1" href="#philosophy">OVERVIEW</a>
-<a class="font-code-md text-code-md uppercase tracking-widest text-on-surface-variant
-hover:text-on-surface transition-colors" href="#skills">SKILLS</a>
-<a class="font-code-md text-code-md uppercase tracking-widest text-on-surface-variant
-hover:text-on-surface transition-colors" href="#work">PROJECTS</a>
-<a class="font-code-md text-code-md uppercase tracking-widest text-on-surface-variant
-hover:text-on-surface transition-colors" href="#history">EXPERIENCE</a>
-<a class="font-code-md text-code-md uppercase tracking-widest text-on-surface-variant
-hover:text-on-surface transition-colors" href="#connect">CONNECT</a>
-</div>
-<div class="flex items-center gap-3">
-<a class="hidden sm:inline-flex px-4 py-2 bg-primary text-on-primary font-code-md font
-bold uppercase tracking-widest rounded-md" href="#">RESUME</a>
-<button id="mobile-menu-btn" class="md:hidden text-on-surface text-2xl">☰</button>
-</div></div>
-<div id="mobile-menu" class="hidden md:hidden py-4 border-t border-outline-variant flex
-flex-col gap-4">
-<a href="#philosophy">OVERVIEW</a>
-<a href="#skills">SKILLS</a>
-<a href="#work">PROJECTS</a>
-<a href="#history">EXPERIENCE</a>
-<a href="#connect">CONNECT</a>
-</div></div></nav>
-<main class="max-w-[1100px] mx-auto pt-24 md:pt-32 px-4 sm:px-6 lg:px-8"><!-- HERO SECTION -->
-<section class="min-h-[70vh] flex flex-col justify-center relative mb-24" id="philosophy">
-<div class="absolute -left-24 top-0 opacity-10 pointer-events-none">
-<h2 class="hero-bg-text font-headline-xl text-[80px] sm:text-[120px] md:text-[180px] lg:text
-[240px] leading-none select-none">CODE</h2>
-</div>
-<div class="relative z-10">
-<div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full border border-secondary
-30 bg-secondary/5 mb-8">
-<span class="w-2 h-2 bg-secondary rounded-full status-pulse"></span>
-<span class="font-code-md text-[12px] text-secondary uppercase tracking
-widest">AVAILABLE FOR NEW OPPORTUNITIES</span>
-</div>
-<h1 class="hero-title text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-primary mb-2
-leading-[0.85]">
-RAVI PANDEY
-</h1>
-<h2 class="font-headline-lg text-2xl md:text-4xl text-on-surface mb-8 opacity-80">
-Full-Stack Developer | <span class="text-secondary">Backend Preferred</span>
-</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
-Passionate about building <span class="text-secondary italic">high-performance
-systems</span>. Expert in JavaScript and TypeScript, focused on architecting low-latency
-backend services and scalable data pipelines.
-</p>
-<div class="mt-12 flex gap-4">
-<div class="h-[1px] w-24 bg-outline-variant self-center"></div>
-<span class="font-code-md text-label-sm uppercase text-outline">PERFORMANCE FIRST •
-SCALE DRIVEN</span>
-</div>
-</div>
-</section>
-<!-- TECHNICAL SKILLS (Expanded) -->
-<section class="py-section-gap" id="skills">
-<div class="mb-12">
-<h3 class="font-label-sm text-label-sm text-secondary uppercase mb-2">CORE TECH</h3>
-<h2 class="font-headline-lg text-headline-lg text-on-surface">Technical Skills</h2>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-<!-- Frontend -->
-<div class="glass-card p-6 rounded-xl border-l-4 border-l-primary">
-<h4 class="font-code-md text-primary mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-sm">laptop_mac</span>
-Frontend
-</h4>
-<ul class="space-y-4">
-<li class="">
-<div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">React / Next.js</span>
-<span class="text-[10px] text-outline">EXPERT</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-primary h-full w-[90%]"></div>
-</div>
-</li>
-<li class="">
-<div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">Tailwind CSS</span>
-<span class="text-[10px] text-outline">ADVANCED</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-primary h-full w-[95%]"></div>
-</div>
-</li>
-<li class="">
-<div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">TypeScript</span>
-<span class="text-[10px] text-outline">EXPERT</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-primary h-full w-[92%]"></div>
-</div>
-</li>
-</ul>
-</div>
-<!-- Backend -->
-<div class="glass-card p-6 rounded-xl border-l-4 border-l-secondary" style="--mouse-x:
-242px; --mouse-y: 155.8125px;">
-<h4 class="font-code-md text-secondary mb-4 flex items-center gap-2">
-<span class="material-symbols-outlined text-sm">terminal</span>
-Backend
-</h4>
-<ul class="space-y-4">
-<li class=""><div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">Node.js / Bun</span>
-<span class="text-[10px] text-outline">EXPERT</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-secondary h-full w-[95%]"></div>
-</div>
-</li>
-<li class="">
-<div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">Fastify / Express</span>
-<span class="text-[10px] text-outline">EXPERT</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-secondary h-full w-[90%]"></div>
-</div>
-</li>
-<li class="">
-<div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">Microservices</span>
-<span class="text-[10px] text-outline">CORE</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-secondary h-full w-[85%]"></div>
-</div>
-</li>
-</ul>
-</div>
-<!-- Databases -->
-<div class="glass-card p-6 rounded-xl border-l-4 border-l-on-surface" style="--mouse-x:
-146px; --mouse-y: 110.8125px;">
-<h4 class="font-code-md text-on-surface mb-4 flex items-center gap-2">
-<span class="material-symbols-outlined text-sm">database</span>
-Databases
-</h4>
-<ul class="space-y-4">
-<li class="">
-<div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">PostgreSQL</span>
-<span class="text-[10px] text-outline">Drizzle ORM</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden"><div class="bg-on-surface h-full w-[88%]"></div>
-</div>
-</li>
-<li class="">
-<div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">Redis</span>
-<span class="text-[10px] text-outline">Pub/Sub</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-on-surface h-full w-[80%]"></div>
-</div>
-</li>
-<li class="">
-<div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">MongoDB</span>
-<span class="text-[10px] text-outline">Schema-less</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-on-surface h-full w-[75%]"></div>
-</div>
-</li>
-</ul>
-</div>
-<!-- DevOps -->
-<div class="glass-card p-6 rounded-xl border-l-4 border-l-outline" style="--mouse-x: 204px; -
-mouse-y: 135.8125px;">
-<h4 class="font-code-md text-outline mb-4 flex items-center gap-2">
-<span class="material-symbols-outlined text-sm">deployed_code</span>
-DevOps
-</h4>
-<ul class="space-y-4">
-<li class="">
-<div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">Docker</span>
-<span class="text-[10px] text-outline">Containerization</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-outline h-full w-[82%]"></div>
-</div>
-</li>
-<li class="">
-<div class="flex justify-between items-center mb-1"><span class="font-body-md text-on-surface">CI/CD</span>
-<span class="text-[10px] text-outline">GH Actions</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-outline h-full w-[78%]"></div>
-</div>
-</li>
-<li class="">
-<div class="flex justify-between items-center mb-1">
-<span class="font-body-md text-on-surface">Git</span>
-<span class="text-[10px] text-outline">Version Control</span>
-</div>
-<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="bg-outline h-full w-[95%]"></div>
-</div>
-</li>
-</ul>
-</div>
-</div>
-</section>
-<!-- PROFESSIONAL EXPERIENCE (Redesigned) -->
-<section class="py-section-gap" id="history">
-<div class="mb-16">
-<h3 class="font-label-sm text-label-sm text-secondary uppercase mb-2">CAREER LOG</h3>
-<h2 class="font-headline-lg text-headline-lg text-on-surface">Professional Experience</h2>
-</div>
-<div class="space-y-12">
-<!-- Stealth Technocrats -->
-<div class="grid grid-cols-1 md:grid-cols-[200px_1fr] gap-8 group">
-<div class="font-code-md text-label-sm text-outline pt-2">
-2023 — PRESENT
-</div>
-<div class="glass-card p-8 rounded-xl border-transparent group-hover:border-secondary/20
-relative" style="--mouse-x: 267px; --mouse-y: 313.625px;">
-<div class="flex flex-col md:flex-row md:items-center justify-between mb-4">
-<h4 class="font-headline-lg text-2xl text-primary">Stealth Technocrats</h4>
-<span class="font-code-md text-label-sm text-secondary opacity-0 group-hover:opacity-100
-transition-opacity">SENIOR DEVELOPER</span>
-</div>
-<ul class="font-body-md text-on-surface-variant space-y-4 mb-6 list-none">
-<li class="flex gap-3">
-<span class="text-secondary font-bold">•</span><span class="">Architected high-performance APIs using <span class="text-secondary
-font-bold">Node.js</span> and <span class="text-secondary font-bold">Bun</span>,
-handling over 10K concurrent requests with sub-50ms latency.</span>
-</li>
-<li class="flex gap-3">
-<span class="text-secondary font-bold">•</span>
-<span class="">Optimized system throughput, successfully reducing API response times
-by <span class="text-secondary font-bold">40%</span> through aggressive caching
-strategies.</span>
-</li>
-<li class="flex gap-3">
-<span class="text-secondary font-bold">•</span>
-<span class="">Implemented <span class="text-on-surface">Drizzle ORM</span> for
-strict type-safety across complex schemas and integrated <span class="text-on
-surface">Redis Pub/Sub</span> for distributed event-driven systems.</span>
-</li>
-</ul>
-<div class="flex flex-wrap gap-2">
-<span class="px-2 py-1 text-[10px] bg-surface-container border border-outline-variant font
-code-md uppercase">Performance Engineering</span>
-<span class="px-2 py-1 text-[10px] bg-surface-container border border-outline-variant font
-code-md uppercase">Fastify / Bun</span>
-<span class="px-2 py-1 text-[10px] bg-surface-container border border-outline-variant font
-code-md uppercase">Redis Pub/Sub</span>
-</div>
-</div>
-</div>
-<!-- Gaotek -->
-<div class="grid grid-cols-1 md:grid-cols-[200px_1fr] gap-8 group">
-<div class="font-code-md text-label-sm text-outline pt-2">
-2022 — 2023
-</div>
-<div class="glass-card p-8 rounded-xl border-transparent group-hover:border-primary/20"
-style="--mouse-x: 259px; --mouse-y: 176.625px;">
-<div class="flex flex-col md:flex-row md:items-center justify-between mb-4">
-<h4 class="font-headline-lg text-2xl text-on-surface">Gaotek</h4>
-<span class="font-code-md text-label-sm text-primary opacity-0 group-hover:opacity-100
-transition-opacity">FULL-STACK ENGINEER</span>
-</div>
-<ul class="font-body-md text-on-surface-variant space-y-4 mb-6 list-none">
-<li class="flex gap-3">
-<span class="text-primary font-bold">•</span><span class="">Managed mission-critical database migrations involving over <span
-class="text-primary font-bold">50M+ records</span> with zero system downtime.</span>
-</li>
-<li class="flex gap-3">
-<span class="text-primary font-bold">•</span>
-<span class="">Developed and maintained new features for high-throughput enterprise
-asset tracking systems.</span>
-</li>
-<li class="flex gap-3">
-<span class="text-primary font-bold">•</span>
-<span class="">Ensured seamless data flow and integrity across complex, distributed
-networks.</span>
-</li>
-</ul>
-<div class="flex flex-wrap gap-2">
-<span class="px-2 py-1 text-[10px] bg-surface-container border border-outline-variant font
-code-md uppercase">Data Migration</span>
-<span class="px-2 py-1 text-[10px] bg-surface-container border border-outline-variant font
-code-md uppercase">Enterprise Systems</span>
-<span class="px-2 py-1 text-[10px] bg-surface-container border border-outline-variant font
-code-md uppercase">PostgreSQL</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- FEATURED PROJECTS -->
-<section class="py-section-gap" id="work">
-<div class="mb-12 flex justify-between items-end">
-<div>
-<h3 class="font-label-sm text-label-sm text-secondary uppercase mb-2">SELECTED
-WORKS</h3>
-<h2 class="font-headline-lg text-headline-lg text-on-surface">Featured Projects</h2>
-</div>
-<div class="hidden md:block font-code-md text-label-sm text-outline">
-TOTAL COMMITS: 4,821
-</div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-<!-- Project 1 -->
-<div class="group relative aspect-video overflow-hidden rounded-xl border border-outline
-variant"><div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group
-hover:scale-110" data-alt="HireHub platform dashboard" style="background-image:
-url('https://lh3.googleusercontent.com/aida-public
-AB6AXuAS7Xo6dzkmGqeTBHDDw2RdC9Z0XDeewi4lGNpukpSq9TN4Q62bbO0DrsLQ09eAG
-JZDQNWW5hw5S55xqeLZvybE4bnhdu9oGABu68ltQ1YvC4cRhL_at1XHdxQ6C0lexxgErIAvqk
-lVa_izAYNoVxuusUWl8TTZzBMkK5QntzRovuK9ajrtQ_GouYMeiRj3yo4tbOo6IszcYYL4ykOXXC
-x_oRlbaeHPSIOAQI0tgWAaL2z0FHQ3B7LFoQ8W6sSx3oi3OU_9RV3E')"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to
-transparent"></div>
-<div class="absolute bottom-0 left-0 p-8 w-full">
-<div class="flex gap-2 mb-4">
-<span class="px-2 py-0.5 bg-secondary text-on-secondary font-code-md text-[10px]
-tracking-widest uppercase">NODE.JS</span>
-<span class="px-2 py-0.5 bg-surface-container border border-outline-variant font-code-md
-text-[10px] tracking-widest uppercase text-on-surface">POSTGRES</span>
-</div>
-<h4 class="font-headline-lg text-headline-lg text-on-surface mb-2">HireHub</h4>
-<p class="font-body-md text-body-md text-on-surface-variant opacity-0 translate-y-4
-transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0">
-Enterprise recruitment management system with real-time candidate
-tracking and analytics.
-</p>
-</div>
-</div>
-<!-- Project 2 -->
-<div class="group relative aspect-video overflow-hidden rounded-xl border border-outline
-variant">
-<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group
-hover:scale-110" data-alt="Expense Flow app UI" style="background-image: url('https:/
-lh3.googleusercontent.com/aida-public
-AB6AXuDwA3G2qrkazachtupEYUnXKmgYsAnTmP0F4bDnWIBrCv0AqNZyAjQZdqfikyrJ1
-PuFTMVNgfe7XOjrjJSwVj5wRFMcNbzJl4Dt3bPRyLiuoNTh86dOcaa1SuNPwp70
-crrmxQl5dagw5XJXG3A3vEZrNX16RtNe6EJETV0UNbjjfwt2SEs-4pSapaZfLcUIXSzQ5ng9R1ZE
-_ZcrNDsmtJMqwGmYLVWJ4OwmKeanRLr_TXJkJ810hA5O0BtECNjMqxaGiXKSH9CA')"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to
-transparent"></div>
-<div class="absolute bottom-0 left-0 p-8 w-full">
-<div class="flex gap-2 mb-4">
-<span class="px-2 py-0.5 bg-primary text-on-primary font-code-md text-[10px] tracking
-widest uppercase">REDIS</span>
-<span class="px-2 py-0.5 bg-surface-container border border-outline-variant font-code-md
-text-[10px] tracking-widest uppercase text-on-surface">EXPRESS</span></div>
-<h4 class="font-headline-lg text-headline-lg text-on-surface mb-2">Expense Flow</h4>
-<p class="font-body-md text-body-md text-on-surface-variant opacity-0 translate-y-4
-transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0">
-Low-latency financial ledger system built for high-concurrency transaction
-processing.
-</p>
-</div>
-</div>
-<!-- Project 3 - Wide -->
-<div class="project-wide md:col-span-2 group relative h-[260px] sm:h-[320px] md:h-96
-overflow-hidden rounded-xl border border-outline-variant">
-<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group
-hover:scale-105" data-alt="Code Xerox architecture conceptual art" style="background
-image: url('https://lh3.googleusercontent.com/aida-public
-AB6AXuCpvmg_6Lot7jQehd2TYpnKEKdYK9AgvJD-8WNh5zjkg_NzqEsVM
-Bf27AFwEajFtTD8Q2LMRMPKYLWn3Lc9cmznrgXPPt26BpSy12GuL9g4LCuAW8W1fS0H3arrS
-xKsq6eNHe2qmixiCZhceeBKIkqu8xuTCve_edZFK7vOtEtJN2B_fEfr47wlR6J6MMcciN2wvBdi1
-xL9zE7cDwU0PwAx11IPw1LRvsWqeYh0V56ShsYDpoSsa6DmsX4UQKU_QOI6fySqBzec')"><
-div>
-<div class="absolute inset-0 bg-gradient-to-r from-background to-transparent md:bg
-gradient-to-t"></div>
-<div class="absolute inset-0 flex flex-col justify-center p-12 max-w-xl">
-<span class="font-code-md text-secondary text-label-sm mb-4">SYSTEM UTILITY</span>
-<h4 class="font-headline-xl text-headline-lg text-primary mb-4">Code Xerox</h4>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
-Automated repository synchronization tool designed to streamline large
-scale microservice deployments.
-</p>
-<a class="inline-flex items-center gap-2 font-code-md text-code-md text-secondary
-hover:gap-4 transition-all" href="#">
-VIEW ARCHITECTURE <span class="material-symbols
-outlined">arrow_forward</span>
-</a>
-</div>
-</div>
-</div>
-</section>
-<!-- THE CONNECTION -->
-<section class="py-section-gap border-t border-outline-variant" id="connect"><div
-class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-start
-gap-12"><div class="max-w-2xl">
-<h3 class="font-label-sm text-label-sm text-secondary uppercase mb-4 tracking
-widest">Next Steps</h3>
-<h2 class="font-headline-xl text-headline-lg md:text-6xl text-on-surface mb-6 leading
-tight">
-Let's Build Something <span class="text-secondary italic">Great</span>
-</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-Currently open to senior engineering roles and technical leadership opportunities. Let's
-discuss how I can help scale your backend infrastructure.
-</p>
-</div>
-<div class="flex flex-col items-start md:items-end gap-8 self-center md:self-start">
-<button class="px-12 py-5 bg-secondary text-on-secondary font-code-md text-code-md
-font-bold uppercase tracking-[0.2em] hover:shadow-[0_0_30px_rgba(78,222,163,0.3)]
-transition-all active:scale-95">
-REQUEST CONNECTION
-</button>
-<div class="flex gap-8">
-<a class="font-label-sm text-label-sm text-outline hover:text-secondary transition-colors
-uppercase tracking-widest" href="#">GITHUB</a>
-<a class="font-label-sm text-label-sm text-outline hover:text-secondary transition-colors
-uppercase tracking-widest" href="#">LINKEDIN</a>
-<a class="font-label-sm text-label-sm text-outline hover:text-secondary transition-colors
-uppercase tracking-widest" href="#">TWITTER</a>
-</div>
-</div>
-</div></section>
+
+<nav class="fixed left-0 right-0 top-0 z-50 bg-surface/80 shadow-nav backdrop-blur-xl">
+  <div class="mx-auto flex h-16 w-full max-w-[1100px] items-center justify-between px-4 sm:px-6 lg:px-8">
+    <div class="font-headline text-2xl font-bold tracking-tight text-primary">RAVI.DEV</div>
+    <div class="hidden items-center gap-8 lg:flex">
+      <a class="nav-link border-b-2 border-primary pb-1 font-code text-sm uppercase tracking-[0.22em] text-primary" href="#philosophy">Overview</a>
+      <a class="nav-link font-code text-sm uppercase tracking-[0.22em] text-on-surface-variant transition-colors hover:text-on-surface" href="#skills">Skills</a>
+      <a class="nav-link font-code text-sm uppercase tracking-[0.22em] text-on-surface-variant transition-colors hover:text-on-surface" href="#history">Experience</a>
+      <a class="nav-link font-code text-sm uppercase tracking-[0.22em] text-on-surface-variant transition-colors hover:text-on-surface" href="#work">Projects</a>
+      <a class="nav-link font-code text-sm uppercase tracking-[0.22em] text-on-surface-variant transition-colors hover:text-on-surface" href="#connect">Connect</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a class="hidden rounded-md bg-primary px-4 py-2 font-code text-sm font-bold uppercase tracking-[0.2em] text-on-primary lg:inline-flex" href="./Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+      <button aria-expanded="false" aria-label="Toggle menu" class="text-2xl text-on-surface lg:hidden" id="mobile-menu-btn" type="button">☰</button>
+    </div>
+  </div>
+  <div class="mx-auto hidden w-full max-w-[1100px] px-4 pb-4 sm:px-6 lg:px-8" id="mobile-menu">
+    <div class="flex flex-col gap-4 rounded-xl border border-outline-variant bg-surface-container/90 p-4">
+      <a class="font-code text-sm uppercase tracking-[0.2em] text-on-surface" href="#philosophy">Overview</a>
+      <a class="font-code text-sm uppercase tracking-[0.2em] text-on-surface" href="#skills">Skills</a>
+      <a class="font-code text-sm uppercase tracking-[0.2em] text-on-surface" href="#work">Projects</a>
+      <a class="font-code text-sm uppercase tracking-[0.2em] text-on-surface" href="#history">Experience</a>
+      <a class="font-code text-sm uppercase tracking-[0.2em] text-on-surface" href="#connect">Connect</a>
+    </div>
+  </div>
+</nav>
+
+<main class="mx-auto w-full max-w-[1100px] px-4 pt-24 sm:px-6 md:pt-32 lg:px-8">
+  <section class="relative mb-24 flex min-h-[70vh] flex-col justify-center overflow-hidden" id="philosophy">
+    <div class="hero-backdrop pointer-events-none opacity-10">
+      <h2 class="hero-bg-text font-headline">CODE</h2>
+    </div>
+    <div class="relative z-10">
+      <div class="mb-8 inline-flex items-center gap-3 rounded-full border border-secondary/30 bg-secondary/5 px-4 py-1.5">
+        <span class="status-pulse h-2 w-2 rounded-full bg-secondary"></span>
+        <span class="font-code text-[12px] uppercase tracking-[0.24em] text-secondary">Available for new opportunities</span>
+      </div>
+      <h1 class="hero-title mb-2 text-5xl font-bold leading-[0.85] text-primary sm:text-6xl md:text-7xl lg:text-8xl">RAVI PANDEY</h1>
+      <h2 class="mb-8 font-headline text-2xl text-on-surface opacity-80 md:text-4xl">Full-Stack Developer | <span class="text-secondary">Backend Preferred</span></h2>
+      <p class="max-w-2xl font-body text-xl leading-relaxed text-on-surface-variant">
+        Passionate about building <span class="italic text-secondary">high-performance systems</span>. Expert in JavaScript and TypeScript, focused on architecting low-latency backend services and scalable data pipelines.
+      </p>
+      <div class="mt-12 flex gap-4">
+        <div class="h-px w-24 self-center bg-outline-variant"></div>
+        <span class="font-code text-[11px] uppercase tracking-[0.22em] text-outline">Performance First • Scale Driven</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-[80px]" id="skills">
+    <div class="mb-12">
+      <h3 class="mb-2 font-code text-[11px] uppercase tracking-[0.24em] text-secondary">Core Tech</h3>
+      <h2 class="font-headline text-4xl text-on-surface">Technical Skills</h2>
+    </div>
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+      <div class="glass-card rounded-xl border-l-4 border-l-primary p-6">
+        <h4 class="mb-4 flex items-center gap-2 font-code text-primary">
+          <span class="material-symbols-outlined text-sm">laptop_mac</span>
+          Frontend
+        </h4>
+        <ul class="space-y-4">
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">React / Next.js</span>
+              <span class="text-[10px] text-outline">EXPERT</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[90%] bg-primary"></div>
+            </div>
+          </li>
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">Tailwind CSS</span>
+              <span class="text-[10px] text-outline">ADVANCED</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[95%] bg-primary"></div>
+            </div>
+          </li>
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">TypeScript</span>
+              <span class="text-[10px] text-outline">EXPERT</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[92%] bg-primary"></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="glass-card rounded-xl border-l-4 border-l-secondary p-6">
+        <h4 class="mb-4 flex items-center gap-2 font-code text-secondary">
+          <span class="material-symbols-outlined text-sm">terminal</span>
+          Backend
+        </h4>
+        <ul class="space-y-4">
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">Node.js / Bun</span>
+              <span class="text-[10px] text-outline">EXPERT</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[95%] bg-secondary"></div>
+            </div>
+          </li>
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">Fastify / Express</span>
+              <span class="text-[10px] text-outline">EXPERT</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[90%] bg-secondary"></div>
+            </div>
+          </li>
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">Microservices</span>
+              <span class="text-[10px] text-outline">CORE</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[85%] bg-secondary"></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="glass-card rounded-xl border-l-4 border-l-on-surface p-6">
+        <h4 class="mb-4 flex items-center gap-2 font-code text-on-surface">
+          <span class="material-symbols-outlined text-sm">database</span>
+          Databases
+        </h4>
+        <ul class="space-y-4">
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">PostgreSQL</span>
+              <span class="text-[10px] text-outline">Drizzle ORM</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[88%] bg-on-surface"></div>
+            </div>
+          </li>
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">Redis</span>
+              <span class="text-[10px] text-outline">Pub/Sub</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[80%] bg-on-surface"></div>
+            </div>
+          </li>
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">MongoDB</span>
+              <span class="text-[10px] text-outline">Schema-less</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[75%] bg-on-surface"></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="glass-card rounded-xl border-l-4 border-l-outline p-6">
+        <h4 class="mb-4 flex items-center gap-2 font-code text-outline">
+          <span class="material-symbols-outlined text-sm">deployed_code</span>
+          DevOps
+        </h4>
+        <ul class="space-y-4">
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">Docker</span>
+              <span class="text-[10px] text-outline">Containerization</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[82%] bg-outline"></div>
+            </div>
+          </li>
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">CI/CD</span>
+              <span class="text-[10px] text-outline">GH Actions</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[78%] bg-outline"></div>
+            </div>
+          </li>
+          <li>
+            <div class="mb-1 flex items-center justify-between">
+              <span class="text-on-surface">Git</span>
+              <span class="text-[10px] text-outline">Version Control</span>
+            </div>
+            <div class="h-1 overflow-hidden rounded-full bg-surface-container-highest">
+              <div class="h-full w-[95%] bg-outline"></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-[80px]" id="history">
+    <div class="mb-16">
+      <h3 class="mb-2 font-code text-[11px] uppercase tracking-[0.24em] text-secondary">Career Log</h3>
+      <h2 class="font-headline text-4xl text-on-surface">Professional Experience</h2>
+    </div>
+
+    <div class="space-y-12">
+      <div class="group grid grid-cols-1 gap-8 md:grid-cols-[200px_1fr]">
+        <div class="pt-2 font-code text-[11px] uppercase tracking-[0.22em] text-outline"> Dec 2024 - Present</div>
+        <div class="glass-card rounded-xl border-transparent p-8 group-hover:border-secondary/20">
+          <div class="mb-4 flex flex-col justify-between md:flex-row md:items-center">
+            <h4 class="font-headline text-3xl text-primary">Stealth Technocrats</h4>
+            <span class="font-code text-[11px] uppercase tracking-[0.2em] text-secondary opacity-0 transition-opacity group-hover:opacity-100">Senior Developer</span>
+          </div>
+          <ul class="mb-6 space-y-4 text-on-surface-variant">
+            <li class="flex gap-3">
+              <span class="font-bold text-secondary">•</span>
+              <span>Architected high-performance APIs using <span class="font-bold text-secondary">Node.js</span> and <span class="font-bold text-secondary">Bun</span>, handling over 10K concurrent requests with sub-50ms latency.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="font-bold text-secondary">•</span>
+              <span>Optimized system throughput, successfully reducing API response times by <span class="font-bold text-secondary">40%</span> through aggressive caching strategies.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="font-bold text-secondary">•</span>
+              <span>Implemented <span class="text-on-surface">Drizzle ORM</span> for strict type-safety across complex schemas and integrated <span class="text-on-surface">Redis Pub/Sub</span> for distributed event-driven systems.</span>
+            </li>
+          </ul>
+          <div class="flex flex-wrap gap-2">
+            <span class="border border-outline-variant bg-surface-container px-2 py-1 font-code text-[10px] uppercase tracking-[0.18em]">Performance Engineering</span>
+            <span class="border border-outline-variant bg-surface-container px-2 py-1 font-code text-[10px] uppercase tracking-[0.18em]">Fastify / Bun</span>
+            <span class="border border-outline-variant bg-surface-container px-2 py-1 font-code text-[10px] uppercase tracking-[0.18em]">Redis Pub/Sub</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group grid grid-cols-1 gap-8 md:grid-cols-[200px_1fr]">
+        <div class="pt-2 font-code text-[11px] uppercase tracking-[0.22em] text-outline"> [ June-Oct ] - 2024</div>
+        <div class="glass-card rounded-xl border-transparent p-8 group-hover:border-primary/20">
+          <div class="mb-4 flex flex-col justify-between md:flex-row md:items-center">
+            <h4 class="font-headline text-3xl text-on-surface">Gaotek</h4>
+            <span class="font-code text-[11px] uppercase tracking-[0.2em] text-primary opacity-0 transition-opacity group-hover:opacity-100">Full-Stack Engineer</span>
+          </div>
+          <ul class="mb-6 space-y-4 text-on-surface-variant">
+            <li class="flex gap-3">
+              <span class="font-bold text-primary">•</span>
+              <span>Managed mission-critical database migrations involving over <span class="font-bold text-primary">50M+ records</span> with zero system downtime.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="font-bold text-primary">•</span>
+              <span>Developed and maintained new features for high-throughput enterprise asset tracking systems.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="font-bold text-primary">•</span>
+              <span>Ensured seamless data flow and integrity across complex, distributed networks.</span>
+            </li>
+          </ul>
+          <div class="flex flex-wrap gap-2">
+            <span class="border border-outline-variant bg-surface-container px-2 py-1 font-code text-[10px] uppercase tracking-[0.18em]">Data Migration</span>
+            <span class="border border-outline-variant bg-surface-container px-2 py-1 font-code text-[10px] uppercase tracking-[0.18em]">Enterprise Systems</span>
+            <span class="border border-outline-variant bg-surface-container px-2 py-1 font-code text-[10px] uppercase tracking-[0.18em]">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-[80px]" id="work">
+    <div class="mb-12 flex items-end justify-between">
+      <div>
+        <h3 class="mb-2 font-code text-[11px] uppercase tracking-[0.24em] text-secondary">Selected Works</h3>
+        <h2 class="font-headline text-4xl text-on-surface">Featured Projects</h2>
+      </div>
+      <div class="hidden font-code text-[11px] uppercase tracking-[0.22em] text-outline lg:block">Total Commits: 4,821</div>
+    </div>
+
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
+      <div class="project-grid group relative aspect-video overflow-hidden rounded-xl border border-outline-variant">
+        <div class="project-panel project-panel--hirehub"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 w-full p-8">
+          <div class="mb-4 flex gap-2">
+            <span class="bg-secondary px-2 py-0.5 font-code text-[10px] uppercase tracking-[0.2em] text-on-secondary">Node.js</span>
+            <span class="border border-outline-variant bg-surface-container px-2 py-0.5 font-code text-[10px] uppercase tracking-[0.2em] text-on-surface">Postgres</span>
+          </div>
+          <h4 class="mb-2 font-headline text-4xl text-on-surface">HireHub</h4>
+          <p class="font-body text-on-surface-variant transition-all duration-500 lg:translate-y-4 lg:opacity-0 lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+            Enterprise recruitment management system with real-time candidate tracking and analytics.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-3 transition-all duration-500 lg:translate-y-4 lg:opacity-0 lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+            <a class="inline-flex items-center gap-2 border border-outline-variant bg-surface-container/80 px-3 py-2 font-code text-[11px] uppercase tracking-[0.2em] text-on-surface transition-colors hover:border-secondary hover:text-secondary" href="https://github.com/RaviPandey2002/HireHub" target="_blank" rel="noreferrer">
+              Github
+            </a>
+            <a class="inline-flex items-center gap-2 bg-secondary px-3 py-2 font-code text-[11px] uppercase tracking-[0.2em] text-on-secondary transition-all hover:shadow-[0_0_20px_rgba(78,222,163,0.28)]" href="https://hire-hub-steel.vercel.app/" target="_blank" rel="noreferrer">
+              Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-grid group relative aspect-video overflow-hidden rounded-xl border border-outline-variant">
+        <div class="project-panel project-panel--expense"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 w-full p-8">
+          <div class="mb-4 flex gap-2">
+            <span class="bg-primary px-2 py-0.5 font-code text-[10px] uppercase tracking-[0.2em] text-on-primary">Redis</span>
+            <span class="border border-outline-variant bg-surface-container px-2 py-0.5 font-code text-[10px] uppercase tracking-[0.2em] text-on-surface">Express</span>
+          </div>
+          <h4 class="mb-2 font-headline text-4xl text-on-surface">Expense Management System</h4>
+          <p class="font-body text-on-surface-variant transition-all duration-500 lg:translate-y-4 lg:opacity-0 lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+            Low-latency financial ledger system built for high-concurrency transaction processing.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-3 transition-all duration-500 lg:translate-y-4 lg:opacity-0 lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+            <a class="inline-flex items-center gap-2 border border-outline-variant bg-surface-container/80 px-3 py-2 font-code text-[11px] uppercase tracking-[0.2em] text-on-surface transition-colors hover:border-primary hover:text-primary" href="https://github.com/RaviPandey2002/Expense-Management-System" target="_blank" rel="noreferrer">
+              Github
+            </a>
+            <a class="inline-flex items-center gap-2 bg-primary px-3 py-2 font-code text-[11px] uppercase tracking-[0.2em] text-on-primary transition-all hover:shadow-[0_0_20px_rgba(216,226,255,0.24)]" href="https://expense-management-system-bice.vercel.app/" target="_blank" rel="noreferrer">
+              Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-grid project-wide group relative h-[260px] overflow-hidden rounded-xl border border-outline-variant sm:h-[320px] lg:col-span-2 lg:h-96">
+        <div class="project-panel project-panel--xerox"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-background to-transparent lg:bg-gradient-to-t"></div>
+        <div class="absolute inset-0 flex max-w-xl flex-col justify-center p-8 sm:p-12">
+          <span class="mb-4 font-code text-[11px] uppercase tracking-[0.24em] text-secondary">System Utility</span>
+          <h4 class="mb-4 font-headline text-4xl text-primary lg:text-5xl">Code Xerox</h4>
+          <p class="mb-6 font-body text-lg leading-relaxed text-on-surface-variant">
+            Automated repository synchronization tool designed to streamline large-scale microservice deployments.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a class="inline-flex items-center gap-2 border border-outline-variant bg-surface-container/80 px-3 py-2 font-code text-[11px] uppercase tracking-[0.2em] text-on-surface transition-colors hover:border-secondary hover:text-secondary" href="https://github.com/RaviPandey2002/Code-Xerox" target="_blank" rel="noreferrer">
+              Github
+            </a>
+            <a class="inline-flex items-center gap-2 bg-secondary px-3 py-2 font-code text-[11px] uppercase tracking-[0.2em] text-on-secondary transition-all hover:shadow-[0_0_20px_rgba(78,222,163,0.28)]" href="https://code-xerox-i8fr.onrender.com/" target="_blank" rel="noreferrer">
+              Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-outline-variant py-[80px] scroll-mt-24" id="connect">
+    <div class="mx-auto flex max-w-container-max flex-col items-start justify-between gap-12 md:flex-row">
+      <div class="max-w-2xl">
+        <h3 class="mb-4 font-code text-[11px] uppercase tracking-[0.24em] text-secondary">Next Steps</h3>
+        <h2 class="mb-6 font-headline text-4xl leading-tight text-on-surface md:text-6xl">Let's Build Something <span class="italic text-secondary">Great</span></h2>
+        <p class="font-body text-xl leading-relaxed text-on-surface-variant">
+          Currently open for software engineering roles. Let's discuss how I can help scale your backend infrastructure.
+        </p>
+      </div>
+      <div class="flex flex-col items-start gap-8 self-center md:items-end md:self-start">
+        <a class="bg-secondary px-12 py-5 font-code text-sm font-bold uppercase tracking-[0.2em] text-on-secondary transition-all hover:shadow-[0_0_30px_rgba(78,222,163,0.3)] active:scale-95" href="mailto:ravi2001pandey@gmail.com?subject=Let's%20work%20together" target="_blank" rel="noreferrer">
+          Request Connection
+        </a>
+        <div class="flex gap-8">
+          <a class="font-code text-[11px] uppercase tracking-[0.22em] text-outline transition-colors hover:text-secondary" href="https://github.com/RaviPandey2002/" target="_blank" rel="noreferrer">Github</a>
+          <a class="font-code text-[11px] uppercase tracking-[0.22em] text-outline transition-colors hover:text-secondary" href="https://www.linkedin.com/in/ravi2002pandey/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="font-code text-[11px] uppercase tracking-[0.22em] text-outline transition-colors hover:text-secondary" href="mailto:ravi2001pandey@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<!-- Footer -->
-<footer class="w-full py-12 px-gutter flex flex-col md:flex-row justify-between items-center
-gap-4 max-w-container-max mx-auto border-t border-outline-variant mt-section-gap bg
-surface-container-lowest">
-<div class="font-code-md text-code-md font-bold text-on-surface uppercase">RAVI
-PANDEY</div>
-<div class="font-label-sm text-label-sm uppercase text-secondary">
-© 2024 RAVI PANDEY. ENGINEERED FOR PERFORMANCE.
-</div>
-<div class="flex gap-6">
-<a class="font-label-sm text-label-sm uppercase text-on-surface-variant hover:text
-secondary transition-colors opacity-80 hover:opacity-100" href="#">GITHUB</a>
-<a class="font-label-sm text-label-sm uppercase text-on-surface-variant hover:textsecondary transition-colors opacity-80 hover:opacity-100" href="#">LINKEDIN</a>
-<a class="font-label-sm text-label-sm uppercase text-on-surface-variant hover:text
-secondary transition-colors opacity-80 hover:opacity-100" href="#">TWITTER</a>
-<a class="font-label-sm text-label-sm uppercase text-on-surface-variant hover:text
-secondary transition-colors opacity-80 hover:opacity-100" href="#">EMAIL</a>
-</div>
+
+<footer class="mx-auto mt-[80px] flex w-full max-w-[1100px] flex-col items-center justify-between gap-4 border-t border-outline-variant bg-surface-container-lowest px-4 py-12 sm:px-6 md:flex-row lg:px-8">
+  <div class="font-code text-sm font-bold uppercase text-on-surface">RAVI PANDEY</div>
+  <div class="font-code text-[11px] uppercase tracking-[0.2em] text-secondary">© 2026 Ravi Pandey. Engineered for performance.</div>
+  <div class="flex gap-6">
+    <a class="font-code text-[11px] uppercase tracking-[0.2em] text-on-surface-variant opacity-80 transition-colors hover:text-secondary hover:opacity-100" href="https://github.com/RaviPandey2002/" target="_blank" rel="noreferrer">Github</a>
+    <a class="font-code text-[11px] uppercase tracking-[0.2em] text-on-surface-variant opacity-80 transition-colors hover:text-secondary hover:opacity-100" href="https://www.linkedin.com/in/ravi2002pandey/" target="_blank" rel="noreferrer">LinkedIn</a>
+    <a class="font-code text-[11px] uppercase tracking-[0.2em] text-on-surface-variant opacity-80 transition-colors hover:text-secondary hover:opacity-100" href="mailto:ravi2001pandey@gmail.com">Email</a>
+  </div>
 </footer>
-<!-- Micro-interactions Script -->
+
 <script>
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-anchor.addEventListener('click', function (e) {
-e.preventDefault();
-const target = document.querySelector(this.getAttribute('href'));
-if (target) {
-target.scrollIntoView({
-behavior: 'smooth'
-});
+const navLinks = Array.from(document.querySelectorAll(".nav-link"));
+const mobileBtn = document.getElementById("mobile-menu-btn");
+const mobileMenu = document.getElementById("mobile-menu");
+const sections = navLinks
+  .map((link) => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
+
+function getSectionsInScrollOrder() {
+  return [...sections].sort((a, b) => a.offsetTop - b.offsetTop);
 }
 
-// Update active state in nav
-document.querySelectorAll('nav a').forEach(nav => {
-nav.classList.remove('text-primary', 'border-b-2', 'border-primary', 'pb-1');
-nav.classList.add('text-on-surface-variant');
-});
-this.classList.add('text-primary', 'border-b-2', 'border-primary', 'pb-1');
-this.classList.remove('text-on-surface-variant');
-});
-});
-  // Simple Parallax for Hero
-window.addEventListener('scroll', () => {
-const scrolled = window.pageYOffset;
-const heroText = document.querySelector('.absolute.-left-24.top-0');
-if(heroText) {
-heroText.style.transform = `translateX(${scrolled * 0.1}px)`;
+function setActiveNav(sectionId) {
+  navLinks.forEach((link) => {
+    const isActive = link.getAttribute("href") === `#${sectionId}`;
+    link.classList.toggle("text-primary", isActive);
+    link.classList.toggle("border-b-2", isActive);
+    link.classList.toggle("border-primary", isActive);
+    link.classList.toggle("pb-1", isActive);
+    link.classList.toggle("text-on-surface-variant", !isActive);
+  });
 }
-});
-  // Hover effect for glass cards
-const cards = document.querySelectorAll('.glass-card');
-cards.forEach(card => {
-card.addEventListener('mousemove', e => {const rect = card.getBoundingClientRect();
-const x = e.clientX - rect.left;
-const y = e.clientY - rect.top;
-card.style.setProperty('--mouse-x', `${x}px`);
-card.style.setProperty('--mouse-y', `${y}px`);
-});
+
+function scrollToSection(target) {
+  const navHeight = 88;
+  const targetTop = target.getBoundingClientRect().top + window.scrollY - navHeight;
+  window.scrollTo({
+    top: Math.max(targetTop, 0),
+    behavior: "smooth"
+  });
+}
+
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+  anchor.addEventListener("click", function (event) {
+    const target = document.querySelector(this.getAttribute("href"));
+    if (!target) return;
+
+    event.preventDefault();
+    scrollToSection(target);
+    setActiveNav(target.id);
+
+    if (mobileMenu && !mobileMenu.classList.contains("hidden")) {
+      mobileMenu.classList.add("hidden");
+      if (mobileBtn) mobileBtn.setAttribute("aria-expanded", "false");
+    }
+  });
 });
 
-const mobileBtn=document.getElementById('mobile-menu-btn');
-const mobileMenu=document.getElementById('mobile-menu');
-if(mobileBtn&&mobileMenu){
-mobileBtn.addEventListener('click',()=>mobileMenu.classList.toggle('hidden'));
+function updateActiveSection() {
+  const navHeight = 88;
+  const scrollPosition = window.scrollY + navHeight + 80;
+  const orderedSections = getSectionsInScrollOrder();
+  let currentSection = orderedSections[0];
+
+  orderedSections.forEach((section) => {
+    if (section.offsetTop <= scrollPosition) {
+      currentSection = section;
+    }
+  });
+
+  if (currentSection) {
+    setActiveNav(currentSection.id);
+  }
+}
+
+window.addEventListener("scroll", () => {
+  const heroText = document.querySelector(".hero-bg-text");
+  if (heroText) {
+    heroText.style.transform = `translateX(${window.pageYOffset * 0.1}px)`;
+  }
+
+  updateActiveSection();
+});
+
+window.addEventListener("load", updateActiveSection);
+
+if (mobileBtn && mobileMenu) {
+  mobileBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+    mobileBtn.setAttribute("aria-expanded", String(!mobileMenu.classList.contains("hidden")));
+  });
 }
 </script>
-</body></html
+</body>
+</html>
